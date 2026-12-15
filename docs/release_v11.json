@@ -4,7 +4,7 @@
   "models": [
     {
       "name": "OmniJev",
-      "repo_id": "tinnel123/OmniJev",
+      "repo_id": "ryanhausen/OmniJev",
       "base_model": "Qwen/Qwen3.5-4B",
       "previous_revision": "6a8bbb1a9fb2a0311f8068e197e6fc33a2156f3c",
       "files": {

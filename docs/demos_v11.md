@@ -4,7 +4,7 @@ Seven short videos and a 35-second compilation, produced with **OmniJev-4B v1.1*
 
 7 支短片与约 35 秒合集，使用 v1.1 4B 的真实推理结果，覆盖 181 个状态、527 个问题；沿用浅色卡片、靛蓝/青绿概率条与双语标题。
 
-[Watch/download the compilation / 合集](https://github.com/tinnel123666888/OmniJev/raw/refs/heads/main/docs/media/v11/showreel.mp4) · [Download the full demo pack / 完整下载包](https://github.com/tinnel123666888/OmniJev/releases/download/v1.1/OmniJev-v1.1-demo-pack-20260928.zip) · [Manifest and SHA-256 hashes](demos_v11_manifest.json)
+[Watch/download the compilation / 合集](https://github.com/JH-DSAI/OmniJev/raw/refs/heads/main/docs/media/v11/showreel.mp4) · [Download the full demo pack / 完整下载包](https://github.com/JH-DSAI/OmniJev/releases/download/v1.1/OmniJev-v1.1-demo-pack-20260928.zip) · [Manifest and SHA-256 hashes](demos_v11_manifest.json)
 
 <table>
 <tr>
